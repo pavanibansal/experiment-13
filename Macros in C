@@ -1,0 +1,23 @@
+1. Write a program to define multiple macro to perform arithmetic functions.
+#include <stdio.h>
+
+// Defining multiple macros for arithmetic operations
+#define ADD(x, y)   ((x) + (y))
+#define SUB(x, y)   ((x) - (y))
+#define MUL(x, y)   ((x) * (y))
+#define DIV(x, y)   ((y) != 0 ? ((x) / (y)) : 0)   // avoid division by zero
+#define MOD(x, y)   ((x) % (y))
+
+int main() {
+    int a = 20, b = 10;
+
+    printf("a = %d, b = %d\n\n", a, b);
+
+    printf("Addition      : %d\n", ADD(a, b));
+    printf("Subtraction   : %d\n", SUB(a, b));
+    printf("Multiplication: %d\n", MUL(a, b));
+    printf("Division      : %d\n", DIV(a, b));
+    printf("Modulus       : %d\n", MOD(a, b));
+
+    return 0;
+}
